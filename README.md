@@ -8,19 +8,18 @@
 
 ## Commands
 
-- `bun dev`: runs whatever you're building.
-- `bun run check`: format checks, lints, type checks, scans for unused code, tests. CI does it.
-- `bun run fix`: lets the agent save some tokens.
+- `bun dev`: runs whatever you're building
+- `bun run check`: format checks, lints, type checks, scans for unused code, tests. CI does it
+- `bun run fix`: lets the agent save some tokens
 
 ## Tooling
 
 Agents write most of the code, so the checks are strict and fast. Cheap feedback steers them.
 
-- **Bun**: TypeScript runtime, package manager, test runner and formatter in one binary.
-- **oxlint**: lints with strict, type-aware rules and reports TypeScript errors (via
-  `oxlint-tsgolint`), so no ESLint and no `tsc`.
-- **knip**: catches unused files, exports and dependencies.
-- **Dependabot**: one grouped PR a month for dependencies, one for GitHub Actions.
+- **Bun**: TypeScript runtime, package manager, test runner and formatter in one binary
+- **oxlint**: lints with strict, type-aware rules and errors reporting (`oxlint-tsgolint`), so no ESLint and no `tsc`
+- **knip**: catches unused files, exports and dependencies
+- **Dependabot**: one grouped PR a month for dependencies, one for GitHub Actions
 
 ## Starting from this template
 
@@ -28,4 +27,4 @@ Agents write most of the code, so the checks are strict and fast. Cheap feedback
 
 ## Keep the oven warm 🍞
 
-- `bun upgrade`, bump `packageManager`, `bun update`.
+- `bun upgrade`, bump `packageManager`, `bun update`
