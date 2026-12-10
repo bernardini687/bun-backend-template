@@ -20,7 +20,13 @@
     "eslint/no-empty": "error",
     "import/no-cycle": "error",
     "import/max-dependencies": ["error", { "max": 20 }],
+    "typescript/no-confusing-void-expression": [
+      "error",
+      { "ignoreArrowShorthand": true }
+    ],
     "eslint/no-unused-vars": "off",
+    "eslint/no-redeclare": "off",
+    "unicorn/no-useless-undefined": "off",
     "promise/always-return": "off",
     "typescript/prefer-readonly-parameter-types": "off",
     "eslint/no-inline-comments": "off",
